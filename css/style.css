@@ -1,0 +1,290 @@
+/* ОСНОВНІ НАЛАШТУВАННЯ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #304131;
+  color: #fa9ea5;
+  font-family: Arial, sans-serif;
+}
+
+/* НАВІГАЦІЯ */
+
+header {
+  background: #fa9ea5;
+  padding: 20px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #304131;
+  text-decoration: none;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* ПРО СЕБЕ */
+
+.about {
+  min-height: 640px;
+  padding: 35px 7% 100px;
+}
+
+.about h1 {
+  text-align: center;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(75px, 10vw, 120px);
+  font-weight: 400;
+  margin-bottom: 50px;
+  color: #fa9ea5;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.about-content img {
+  width: 35%;
+  max-width: 320px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.about-content p {
+  font-size: 25px;
+  line-height: 1.5;
+  max-width: 520px;
+  color: #fa9ea5;
+}
+
+/* РОЖЕВІ ЗАГОЛОВКИ */
+
+.pink-title {
+  background: #fa9ea5;
+  color: #304131;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-margin-top: 85px;
+}
+
+.pink-title h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 58px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* ШЛЯХ */
+
+.path {
+  min-height: 550px;
+  padding: 70px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.path img {
+  width: 38%;
+  max-width: 450px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.path p {
+  width: 52%;
+  max-width: 600px;
+  font-size: 25px;
+  line-height: 1.5;
+  color: #fa9ea5;
+}
+
+/* ПОРТФОЛІО */
+.category-title {
+  text-align: center;
+  color: #fa9ea5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 45px;
+  font-style: italic;
+  margin-bottom: 35px;
+}
+.portfolio {
+  padding: 45px 5% 70px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* КОНТАКТИ */
+
+.contacts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  padding: 80px 5%;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.contacts h3 {
+  color: #fa9ea5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contacts a {
+  color: #fa9ea5;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contacts a:hover {
+  color: white;
+}
+
+/* ПІДВАЛ */
+
+footer {
+  height: 65px;
+  background: #fa9ea5;
+}
+
+/* МОБІЛЬНА ВЕРСІЯ */
+
+@media (max-width: 700px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  nav a {
+    font-size: 22px;
+  }
+
+  .about {
+    padding: 35px 6% 70px;
+  }
+  .about h1 {
+    font-size: 65px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+  }
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content img {
+    width: 85%;
+    max-width: 320px;
+    height: 380px;
+    object-fit: cover;
+  }
+
+  .about-content p {
+    font-size: 20px;
+  }
+
+  .pink-title {
+    min-height: 100px;
+  }
+
+  .pink-title h2 {
+    font-size: 34px;
+    text-align: center;
+  }
+
+  .path {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 6%;
+  }
+
+  .path img {
+    width: 90%;
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+  }
+
+  .path p {
+    width: 100%;
+    max-width: 450px;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 0 8%;
+  }
+
+  .gallery img {
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .contacts {
+    flex-direction: column;
+    gap: 35px;
+  }
+}
