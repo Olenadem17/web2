@@ -58,8 +58,12 @@
         <img src="assets/images/work-01.jpg" alt="Постер 1" />
         <img src="assets/images/work-02.jpg" alt="Постер 2" />
         <img src="assets/images/work-03.PNG" alt="Постер 3" />
-        <img src="assets/images/робота-04.JPG" alt="Постер 4" />
+        <img src="assets/images/work-04.JPG" alt="Постер 4" />
         <img src="assets/images/work-05.PNG" alt="Постер 5" />
+      </div>
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <img src="" alt="Збільшений постер" id="lightbox-image" />
       </div>
     </section>
     <div class="pink-title" id="contacts">
@@ -82,5 +86,28 @@
     </section>
 
     <footer></footer>
+    <script>
+      const galleryImages = document.querySelectorAll(".gallery img");
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = document.getElementById("lightbox-image");
+      const closeButton = document.getElementById("lightbox-close");
+
+      galleryImages.forEach((image) => {
+        image.addEventListener("click", () => {
+          lightboxImage.src = image.src;
+          lightbox.style.display = "flex";
+        });
+      });
+
+      closeButton.addEventListener("click", () => {
+        lightbox.style.display = "none";
+      });
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) {
+          lightbox.style.display = "none";
+        }
+      });
+    </script>
   </body>
 </html>
